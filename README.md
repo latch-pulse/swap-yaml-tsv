@@ -1,0 +1,1 @@
+Reads Docker YAML swap limits from a clipboard pipe, compares against live host swap usage, and prints TSV alert rows unless suppressed with quiet flag -q.
